@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show Swift version
+        run: swift --version
+
+      - name: Run unit tests
+        run: swift test
+
+      - name: Verify icon generator script compiles
+        run: swiftc -typecheck scripts/generate_icon.swift
+
+      - name: Build and bundle release app
+        run: ./scripts/bundle.sh
+
+      - name: Verify code signature and app bundle
+        run: |
+          codesign -dv --verbose=2 dist/NotchSwipe.app
+          codesign --verify --deep --strict dist/NotchSwipe.app
+          test -f dist/NotchSwipe.app/Contents/Resources/AppIcon.icns
+          test -f dist/NotchSwipe.app/Contents/Info.plist
+
+      - name: Run privacy check
+        run: ./scripts/privacy_check.sh

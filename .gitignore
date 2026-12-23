@@ -1,0 +1,14 @@
+.build/
+.swiftpm/
+dist/
+*.app/
+*.dmg
+*.zip
+*.log
+.DS_Store
+*.xcodeproj/
+xcuserdata/
+*.xcuserstate
+.agents/
+.claude/
+.cursor/

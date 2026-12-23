@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">NotchSwipe — Mercury Chrome macOS App Icon</title>
+  <defs>
+    <linearGradient id="tile-bg" x1="128" y1="25" x2="128" y2="231" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E222A"/>
+      <stop offset="0.52" stop-color="#0F1116"/>
+      <stop offset="1" stop-color="#06070A"/>
+    </linearGradient>
+    <radialGradient id="ambient-sheen" cx="128" cy="61" r="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#CBD5E1" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#94A3B8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen-bg" x1="128" y1="59" x2="128" y2="197" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#181B22"/>
+      <stop offset="1" stop-color="#0D0F14"/>
+    </linearGradient>
+    <radialGradient id="notch-bloom" cx="128" cy="86" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="0.45" stop-color="#CBD5E1" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mercury-ribbon" x1="87.5" y1="88" x2="168.5" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#94A3B8"/>
+      <stop offset="0.20" stop-color="#CBD5E1"/>
+      <stop offset="0.42" stop-color="#FFFFFF"/>
+      <stop offset="0.54" stop-color="#E2E8F0"/>
+      <stop offset="0.68" stop-color="#F8FAFC"/>
+      <stop offset="0.84" stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="crest-sheen" x1="98" y1="88.5" x2="158" y2="88.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="0.50" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.75" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pill-chrome" x1="128" y1="136.75" x2="128" y2="144.25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#E2E8F0"/>
+      <stop offset="1" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="chevron-chrome" x1="81" y1="140.5" x2="175" y2="140.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#94A3B8"/>
+      <stop offset="0.24" stop-color="#E2E8F0"/>
+      <stop offset="0.50" stop-color="#FFFFFF"/>
+      <stop offset="0.76" stop-color="#E2E8F0"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="bezel-rim" x1="128" y1="59" x2="128" y2="197" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#CBD5E1" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#94A3B8" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="128" y1="25" x2="128" y2="231" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="0.45" stop-color="#CBD5E1" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#94A3B8" stop-opacity="0.05"/>
+    </linearGradient>
+    <clipPath id="tile-clip">
+      <path d="M 83.99 25 H 172.01 C 205.05 25, 231 50.95, 231 83.99 V 172.01 C 231 205.05, 205.05 231, 172.01 231 H 83.99 C 50.95 231, 25 205.05, 25 172.01 V 83.99 C 25 50.95, 50.95 25, 83.99 25 Z"/>
+    </clipPath>
+    <clipPath id="screen-clip">
+      <rect x="42" y="59" width="172" height="138" rx="13.5" ry="13.5"/>
+    </clipPath>
+  </defs>
+
+  <path d="M 83.99 25 H 172.01 C 205.05 25, 231 50.95, 231 83.99 V 172.01 C 231 205.05, 205.05 231, 172.01 231 H 83.99 C 50.95 231, 25 205.05, 25 172.01 V 83.99 C 25 50.95, 50.95 25, 83.99 25 Z" fill="url(#tile-bg)"/>
+
+  <g clip-path="url(#tile-clip)">
+    <rect x="25" y="25" width="206" height="206" fill="url(#ambient-sheen)"/>
+
+    <g clip-path="url(#screen-clip)">
+      <rect x="42" y="59" width="172" height="138" fill="url(#screen-bg)"/>
+      <rect x="42" y="59" width="172" height="138" fill="url(#notch-bloom)"/>
+
+      <!-- Layered filter-free soft halo around the Mercury Chrome contour -->
+      <path d="M 87.5 58.5 V 77.88 Q 87.5 88.5 98.12 88.5 H 157.88 Q 168.5 88.5 168.5 77.88 V 58.5"
+            fill="none" stroke="#E2E8F0" stroke-opacity="0.14" stroke-width="11" stroke-linecap="butt" stroke-linejoin="round"/>
+      <path d="M 87.5 58.5 V 77.88 Q 87.5 88.5 98.12 88.5 H 157.88 Q 168.5 88.5 168.5 77.88 V 58.5"
+            fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="7.5" stroke-linecap="butt" stroke-linejoin="round"/>
+
+      <!-- Physical Liquid Obsidian notch fill (straight vertical top cut) -->
+      <path d="M 90 58.5 V 77.5 Q 90 86 98.5 86 H 157.5 Q 166 86 166 77.5 V 58.5 Z" fill="#040406"/>
+
+      <!-- Crisp Mercury Chrome contour ribbon -->
+      <path d="M 87.5 58.5 V 77.88 Q 87.5 88.5 98.12 88.5 H 157.88 Q 168.5 88.5 168.5 77.88 V 58.5"
+            fill="none" stroke="url(#mercury-ribbon)" stroke-width="5" stroke-linecap="butt" stroke-linejoin="round"/>
+
+      <!-- Tapered specular crest sheen -->
+      <line x1="98" y1="88.5" x2="158" y2="88.5" stroke="url(#crest-sheen)" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Precision horizontal swipe gesture glyphs -->
+      <rect x="111" y="136.75" width="34" height="7.5" rx="3.75" fill="url(#pill-chrome)"/>
+      <path d="M 97 129 L 85.5 140.5 L 97 152 M 159 129 L 170.5 140.5 L 159 152"
+            fill="none" stroke="url(#chevron-chrome)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <rect x="42" y="59" width="172" height="138" rx="13.5" ry="13.5" fill="none" stroke="url(#bezel-rim)" stroke-width="1.5"/>
+  </g>
+
+  <path d="M 83.99 25 H 172.01 C 205.05 25, 231 50.95, 231 83.99 V 172.01 C 231 205.05, 205.05 231, 172.01 231 H 83.99 C 50.95 231, 25 205.05, 25 172.01 V 83.99 C 25 50.95, 50.95 25, 83.99 25 Z"
+        fill="none" stroke="url(#tile-rim)" stroke-width="1.4"/>
+</svg>

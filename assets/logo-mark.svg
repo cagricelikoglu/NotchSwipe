@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">NotchSwipe — Monochrome Mark</title>
+  <!-- Pure 1-color vector mark matching NotchSwipe straight-cut notch + horizontal swipe geometry -->
+  <path fill="#111318" d="M 48 44 H 208 C 224 44 236 56 236 72 V 184 C 236 200 224 212 208 212 H 48 C 32 212 20 200 20 184 V 72 C 20 56 32 44 48 44 Z M 48 62 C 42 62 38 66 38 72 V 184 C 38 190 42 194 48 194 H 208 C 214 194 218 190 218 184 V 72 C 218 66 214 62 208 62 H 168 V 88 C 168 98 160 106 150 106 H 106 C 96 106 88 98 88 88 V 62 Z" fill-rule="evenodd"/>
+  <rect x="108" y="142" width="40" height="14" rx="7" fill="#111318"/>
+  <path fill="none" stroke="#111318" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" d="M 90 132 L 73 149 L 90 166 M 166 132 L 183 149 L 166 166"/>
+</svg>

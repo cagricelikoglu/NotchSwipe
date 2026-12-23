@@ -1,0 +1,3 @@
+import NotchSwipeCore
+
+NotchSwipeEntry.run()
